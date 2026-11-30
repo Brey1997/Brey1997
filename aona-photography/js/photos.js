@@ -26,6 +26,13 @@ window.AONA = {
     tiktok: ""
   },
 
+  // Online booking (shown on book.html). Paste your Google Calendar
+  // appointment schedule link here; see README.md for the steps.
+  // Cal.com or Calendly links work too. Leave empty to show an enquiry message.
+  booking: {
+    url: ""
+  },
+
   // Full-screen slideshow on the home page
   hero: ["01.jpg", "02.jpg", "03.jpg", "04.jpg"],
 

@@ -31,6 +31,7 @@
         <div class="dropdown-menu">${catLinks}</div>
       </div>
       <a href="about.html" class="${page === "about" ? "active" : ""}">About</a>
+      <a href="book.html" class="${page === "book" ? "active" : ""}">Book</a>
       <a href="contact.html" class="${page === "contact" ? "active" : ""}">Contact</a>
     </nav>`;
   document.body.prepend(header);
@@ -66,7 +67,7 @@
               <li><a href="mailto:${esc(A.email)}">${esc(A.email)}</a></li>
               <li><a href="tel:${esc(A.phone.replace(/\s/g, ""))}">${esc(A.phone)}</a></li>
               <li>${esc(A.location)}</li>
-              <li style="margin-top:14px"><a href="contact.html" class="btn btn-light" style="padding:10px 22px">Book a session</a></li>
+              <li style="margin-top:14px"><a href="book.html" class="btn btn-light" style="padding:10px 22px">Book a session</a></li>
             </ul>
           </div>
         </div>
@@ -166,6 +167,19 @@
     let tx = 0;
     lb.addEventListener("touchstart", (e) => (tx = e.touches[0].clientX), { passive: true });
     lb.addEventListener("touchend", (e) => { const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1)); });
+  }
+
+  /* ---------- Booking calendar ---------- */
+  const booking = document.getElementById("booking");
+  if (booking) {
+    const url = (A.booking && A.booking.url || "").trim();
+    if (/^https:\/\//.test(url)) {
+      booking.innerHTML = `<iframe src="${esc(url)}" title="Book a session with ${esc(A.brand)}" loading="lazy"></iframe>`;
+    } else {
+      booking.innerHTML = `<div class="booking-empty"><h3>Online booking is coming soon</h3>
+        <p>In the meantime, send me your date and the kind of session you'd like, and I'll confirm availability.</p>
+        <a href="contact.html" class="btn">Send an enquiry</a></div>`;
+    }
   }
 
   /* ---------- Contact details + form ---------- */
