@@ -1,10 +1,10 @@
-# Publishes the aona-photography/ folder to GitHub Pages whenever it changes on main.
+# Publishes the aona-photography/ folder to GitHub Pages on every push to main.
+# Site address: https://brey1997.github.io/Brey1997/
 name: Deploy Aona Photography site
 
 on:
   push:
     branches: [main]
-    paths: ["aona-photography/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
