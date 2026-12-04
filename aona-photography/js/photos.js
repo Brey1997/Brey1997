@@ -40,9 +40,16 @@ window.AONA = {
   },
 
   // Full-screen slideshow on the home page (files in images/hero/)
-  hero: ["hero-01.jpg", "hero-02.jpg", "hero-03.jpg", "hero-04.jpg"],
+  hero: ["hero-01.jpg", "hero-05.jpg", "hero-02.jpg", "hero-03.jpg", "hero-04.jpg"],
 
   categories: [
+    {
+      slug: "graduations",
+      title: "Graduations",
+      intro: "Caps in the air, proud families and the walk across the stage, from campus portraits to commencement.",
+      cover: "graduations-02.jpg",
+      photos: ["graduations-01.jpg", "graduations-02.jpg", "graduations-03.jpg", "graduations-04.jpg", "graduations-05.jpg", "graduations-06.jpg", "graduations-07.jpg", "graduations-08.jpg", "graduations-09.jpg", "graduations-10.jpg", "graduations-11.jpg", "graduations-12.jpg", "graduations-13.jpg", "graduations-14.jpg", "graduations-15.jpg", "graduations-16.jpg"]
+    },
     {
       slug: "portraits",
       title: "Portraits",

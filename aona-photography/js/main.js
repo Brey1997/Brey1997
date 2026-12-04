@@ -57,7 +57,7 @@
         <div class="footer-grid">
           <div>
             <div class="logo">AONA<small>Photography</small></div>
-            <p>${esc(A.tagline)}. Available for portraits, birthday shoots, family sessions and events.</p>
+            <p>${esc(A.tagline)}. Available for graduations, portraits, birthday shoots, family sessions and events.</p>
             <div class="socials">${socialLinks}</div>
           </div>
           <div>
