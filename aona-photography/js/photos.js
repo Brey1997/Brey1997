@@ -33,51 +33,37 @@ window.AONA = {
     url: ""
   },
 
-  // Full-screen slideshow on the home page
-  hero: ["01.jpg", "02.jpg", "03.jpg", "04.jpg"],
+  // Full-screen slideshow on the home page (files in images/hero/)
+  hero: ["hero-01.jpg", "hero-02.jpg", "hero-03.jpg", "hero-04.jpg"],
 
   categories: [
     {
-      slug: "weddings",
-      title: "Weddings",
-      intro: "The vows, the tears, the dance floor: your whole day, told honestly.",
-      cover: "01.jpg",
-      photos: ["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg","08.jpg"]
-    },
-    {
       slug: "portraits",
       title: "Portraits",
-      intro: "Individual and family portraits with character.",
-      cover: "01.jpg",
-      photos: ["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg","08.jpg"]
+      intro: "Individual and group portraits with warmth and character.",
+      cover: "portraits-01.jpg",
+      photos: ["portraits-01.jpg", "portraits-02.jpg", "portraits-03.jpg"]
     },
     {
-      slug: "couples",
-      title: "Couples & Engagements",
-      intro: "Pre-wedding shoots, anniversaries and love stories.",
-      cover: "01.jpg",
-      photos: ["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg","08.jpg"]
+      slug: "birthdays",
+      title: "Birthday Shoots",
+      intro: "Glam, cake and city lights: birthday sessions that feel like a celebration.",
+      cover: "birthdays-01.jpg",
+      photos: ["birthdays-01.jpg", "birthdays-02.jpg", "birthdays-03.jpg", "birthdays-04.jpg", "birthdays-05.jpg", "birthdays-06.jpg"]
+    },
+    {
+      slug: "family",
+      title: "Family",
+      intro: "Parents, little ones and the laughter in between.",
+      cover: "family-03.jpg",
+      photos: ["family-01.jpg", "family-02.jpg", "family-03.jpg", "family-04.jpg", "family-05.jpg"]
     },
     {
       slug: "events",
-      title: "Events",
-      intro: "Birthdays, graduations, launches and celebrations.",
-      cover: "01.jpg",
-      photos: ["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg","08.jpg"]
-    },
-    {
-      slug: "fashion",
-      title: "Fashion & Editorial",
-      intro: "Lookbooks, models and brand campaigns.",
-      cover: "01.jpg",
-      photos: ["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg","08.jpg"]
-    },
-    {
-      slug: "landscapes",
-      title: "Landscapes",
-      intro: "Places and light that made me stop and look.",
-      cover: "01.jpg",
-      photos: ["01.jpg","02.jpg","03.jpg","04.jpg","05.jpg","06.jpg","07.jpg","08.jpg"]
+      title: "Events & Workshops",
+      intro: "Workshops, community gatherings and corporate events, captured candidly.",
+      cover: "events-03.jpg",
+      photos: ["events-01.jpg", "events-02.jpg", "events-03.jpg", "events-04.jpg", "events-05.jpg"]
     }
   ]
 };

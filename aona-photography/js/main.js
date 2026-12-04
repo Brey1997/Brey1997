@@ -44,8 +44,11 @@
   }
 
   /* ---------- Footer ---------- */
-  const strip = A.categories.slice(0, 6).map((c) =>
-    `<a href="gallery.html?c=${c.slug}"><img loading="lazy" src="${img(c.slug, fileOf(c.photos[1] || c.photos[0]))}" alt="${esc(c.title)}"></a>`).join("");
+  const pool = [];
+  for (let r = 0; pool.length < 6 && r < 20; r++)
+    A.categories.forEach((c) => { if (c.photos[r] && pool.length < 6) pool.push([c, c.photos[r]]); });
+  const strip = pool.map(([c, p]) =>
+    `<a href="gallery.html?c=${c.slug}"><img loading="lazy" src="${img(c.slug, fileOf(p))}" alt="${esc(c.title)}"></a>`).join("");
   const footer = document.createElement("footer");
   footer.innerHTML = `
     <div class="instagram-strip">${strip}</div>
@@ -54,7 +57,7 @@
         <div class="footer-grid">
           <div>
             <div class="logo">AONA<small>Photography</small></div>
-            <p>${esc(A.tagline)}. Available for weddings, portraits, events and commissions.</p>
+            <p>${esc(A.tagline)}. Available for portraits, birthday shoots, family sessions and events.</p>
             <div class="socials">${socialLinks}</div>
           </div>
           <div>
@@ -129,7 +132,7 @@
       const nav = document.getElementById("gallery-nav");
       if (nav) nav.innerHTML = `<a href="gallery.html?c=${prev.slug}">&larr; ${esc(prev.title)}</a><a href="gallery.html?c=${next.slug}">${esc(next.title)} &rarr;</a>`;
     } else {
-      items = A.categories.flatMap((c) => c.photos.slice(0, 4).map((p) => ({ src: img(c.slug, fileOf(p)), cap: capOf(p) || c.title, alt: c.title })));
+      items = A.categories.flatMap((c) => c.photos.map((p) => ({ src: img(c.slug, fileOf(p)), cap: capOf(p) || c.title, alt: c.title })));
     }
 
     gallery.innerHTML = items.map((it, i) =>

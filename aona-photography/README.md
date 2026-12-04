@@ -13,7 +13,7 @@ A static photography portfolio: no build step and no server code. It works on Gi
 | `contact.html` | Contact details and booking form |
 
 ## Adding your photos
-1. Put the photos in `images/<category>/` (for example `images/weddings/smith-wedding-01.jpg`).
+1. Put the photos in `images/<category>/` (for example `images/family/family-06.jpg`).
 2. Open `js/photos.js` and list the filenames under that category.
 3. Slideshow images go in `images/hero/` and the `hero` list. Your portrait goes in `images/about.jpg`.
 
@@ -22,7 +22,7 @@ Also fill in your email, phone, location and social links at the top of that fil
 
 **Tip:** Export photos at about 2000px on the long edge, JPEG quality 75–80, so pages load fast.
 
-The images in the folders now are generated placeholders. Replace them with your own photos.
+The site currently shows 19 of your photos in four categories: Portraits, Birthday Shoots, Family, and Events & Workshops. Your photos were resized to 2000px and their hidden metadata (camera and GPS location data) was removed before they were added.
 
 ## Online bookings with Google Calendar (free)
 With a free Gmail account you get one booking page with unlimited appointments.
