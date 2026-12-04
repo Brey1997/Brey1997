@@ -39,6 +39,50 @@ window.AONA = {
     url: ""
   },
 
+  // Packages shown on book.html (and linked from the menu as "Pricing & Booking").
+  // "price" is free text, so you can write "$100", "From $250" or "Custom quote".
+  pricing: [
+    {
+      title: "Regular Shoots",
+      subtitle: "Portraits, birthdays & family",
+      price: "$100",
+      unit: "per shoot",
+      details: [
+        "1 hour 15 minutes of shooting",
+        "One location of your choice",
+        "A second location 1 mile or more away counts as an additional shoot"
+      ],
+      cta: "Book a shoot",
+      href: "#booking"
+    },
+    {
+      title: "Graduations",
+      subtitle: "Campus & commencement",
+      price: "$100",
+      unit: "per session",
+      details: [
+        "5 professionally edited photos",
+        "Plus 20 additional unedited photos",
+        "Caps, gowns, friends and family welcome"
+      ],
+      cta: "Book a grad session",
+      href: "#booking"
+    },
+    {
+      title: "Weddings & Events",
+      subtitle: "Weddings, parties, corporate & community",
+      price: "Custom quote",
+      unit: "after a consultation",
+      details: [
+        "We meet first to talk through your day",
+        "Coverage tailored to your schedule and guest count",
+        "You get a clear quote before anything is booked"
+      ],
+      cta: "Request a consultation",
+      href: "contact.html"
+    }
+  ],
+
   // Full-screen slideshow on the home page (files in images/hero/)
   hero: ["hero-01.jpg", "hero-05.jpg", "hero-02.jpg", "hero-03.jpg", "hero-04.jpg"],
 

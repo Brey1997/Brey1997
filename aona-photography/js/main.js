@@ -31,7 +31,7 @@
         <div class="dropdown-menu">${catLinks}</div>
       </div>
       <a href="about.html" class="${page === "about" ? "active" : ""}">About</a>
-      <a href="book.html" class="${page === "book" ? "active" : ""}">Book</a>
+      <a href="book.html" class="${page === "book" ? "active" : ""}">Pricing &amp; Booking</a>
       <a href="contact.html" class="${page === "contact" ? "active" : ""}">Contact</a>
     </nav>`;
   document.body.prepend(header);
@@ -170,6 +170,19 @@
     let tx = 0;
     lb.addEventListener("touchstart", (e) => (tx = e.touches[0].clientX), { passive: true });
     lb.addEventListener("touchend", (e) => { const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1)); });
+  }
+
+  /* ---------- Pricing ---------- */
+  const pricing = document.getElementById("pricing");
+  if (pricing && A.pricing) {
+    pricing.innerHTML = A.pricing.map((p) => `
+      <div class="price-card reveal">
+        <span class="eyebrow">${esc(p.subtitle || "")}</span>
+        <h3>${esc(p.title)}</h3>
+        <div class="price">${esc(p.price)}<small>${esc(p.unit || "")}</small></div>
+        <ul>${(p.details || []).map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
+        <a class="btn" href="${esc(p.href || "#booking")}">${esc(p.cta || "Book now")}</a>
+      </div>`).join("");
   }
 
   /* ---------- Booking calendar ---------- */
