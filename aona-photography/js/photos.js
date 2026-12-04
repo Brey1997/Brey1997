@@ -36,7 +36,7 @@ window.AONA = {
   // appointment schedule link here; see README.md for the steps.
   // Cal.com or Calendly links work too. Leave empty to show an enquiry message.
   booking: {
-    url: ""
+    url: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1SnDWtyjkB9JYtDQmJlf_QkfgY8rjvAWOibUa03lRNrtnQZGLhbr_ngaWZqN9z0kw45D93m-yI?gv=true"
   },
 
   // Packages shown on book.html (and linked from the menu as "Pricing & Booking").
