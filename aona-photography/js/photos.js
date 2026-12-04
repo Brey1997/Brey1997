@@ -55,7 +55,7 @@ window.AONA = {
       title: "Portraits",
       intro: "Individual and group portraits with warmth and character.",
       cover: "portraits-01.jpg",
-      photos: ["portraits-01.jpg", "portraits-02.jpg", "portraits-03.jpg"]
+      photos: ["portraits-01.jpg", "portraits-05.jpg", "portraits-04.jpg", "portraits-02.jpg", "portraits-03.jpg"]
     },
     {
       slug: "birthdays",
@@ -74,9 +74,9 @@ window.AONA = {
     {
       slug: "events",
       title: "Events & Workshops",
-      intro: "Workshops, community gatherings and corporate events, captured candidly.",
+      intro: "Workshops, community gatherings, sports days and corporate events, captured candidly.",
       cover: "events-03.jpg",
-      photos: ["events-01.jpg", "events-02.jpg", "events-03.jpg", "events-04.jpg", "events-05.jpg"]
+      photos: ["events-01.jpg", "events-07.jpg", "events-02.jpg", "events-06.jpg", "events-03.jpg", "events-08.jpg", "events-04.jpg", "events-05.jpg"]
     }
   ]
 };
