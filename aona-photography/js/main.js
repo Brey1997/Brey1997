@@ -194,13 +194,21 @@
   if (typeSelect) typeSelect.innerHTML = `<option value="">Choose one…</option>` + A.categories.map((c) => `<option>${esc(c.title)}</option>`).join("") + `<option>Other</option>`;
 
   const form = document.getElementById("contact-form");
-  if (form && !form.getAttribute("action")) {
-    // No form service configured yet: open the visitor's email app with the message filled in.
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
+  if (form) {
+    // Every enquiry is emailed to you by FormSubmit (formsubmit.co).
+    form.action = A.formEndpoint || `https://formsubmit.co/${A.email}`;
+    form.method = "POST";
+    const hidden = { _subject: "New booking enquiry from your website", _template: "table", _honey: "" };
+    Object.entries(hidden).forEach(([k, v]) => {
+      const i = document.createElement("input");
+      i.type = k === "_honey" ? "text" : "hidden"; i.name = k; i.value = v;
+      if (k === "_honey") { i.style.display = "none"; i.tabIndex = -1; i.autocomplete = "off"; }
+      form.append(i);
+    });
+    form.addEventListener("submit", () => {
       const f = new FormData(form);
-      const body = `Name: ${f.get("name")}\nEmail: ${f.get("email")}\nPhone: ${f.get("phone")}\nSession: ${f.get("type")}\nDate: ${f.get("date")}\n\n${f.get("message")}`;
-      location.href = `mailto:${A.email}?subject=${encodeURIComponent("Booking enquiry: " + (f.get("type") || "Photography"))}&body=${encodeURIComponent(body)}`;
+      form.querySelector('[name="_subject"]').value =
+        `New booking enquiry: ${f.get("type") || "Photography"} from ${f.get("name") || "a visitor"}`;
     });
   }
 

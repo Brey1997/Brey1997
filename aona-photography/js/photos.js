@@ -17,14 +17,20 @@
 window.AONA = {
   brand: "Aona Photography",
   tagline: "Telling stories through light",
-  email: "hello@aonaphotography.com",       // TODO: your email
-  phone: "+1 000 000 0000",                  // TODO: your phone
-  location: "Based in ...",                  // TODO: your city
+  email: "tazvityaaubreychihota@gmail.com",
+  phone: "+1 202 644 2250",
+  location: "Serving the DMV area (DC, Maryland & Virginia)",
   social: {
-    instagram: "https://instagram.com/",     // TODO: your links
-    facebook: "https://facebook.com/",
-    tiktok: ""
+    instagram: "https://www.instagram.com/aona0326",
+    facebook: "https://www.facebook.com/aonaofficial",   // check: paste your page's exact link
+    tiktok: "https://www.tiktok.com/@aonaphotography"
   },
+
+  // Where enquiry-form messages are sent. Leave empty to email them to
+  // "email" above via FormSubmit (free, no sign-up). After activation,
+  // FormSubmit gives you a private alias link; paste it here to hide
+  // your address from the page source, e.g. "https://formsubmit.co/abc123..."
+  formEndpoint: "",
 
   // Online booking (shown on book.html). Paste your Google Calendar
   // appointment schedule link here; see README.md for the steps.

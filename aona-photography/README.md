@@ -32,11 +32,14 @@ With a free Gmail account you get one booking page with unlimited appointments.
 4. Click **Save**, open the schedule, click **Share**, choose **Website embed > Inline booking page**, and copy the link inside `src="..."` (it starts with `https://calendar.google.com/calendar/appointments/schedules/`).
 5. Paste that link into `booking.url` in `js/photos.js`.
 
-Each booking appears on your calendar automatically, and both you and the client get a confirmation email. You manage bookings (reschedule, cancel, view client answers) in Google Calendar or its phone app.
+Create the schedule in the same Google account as your email (tazvityaaubreychihota@gmail.com). Each booking then appears on your calendar automatically, and both you and the client get a confirmation email. Turn on notifications in the Google Calendar and Gmail phone apps to get an alert for every new booking. You manage bookings (reschedule, cancel, view client answers) in Google Calendar or its phone app.
 Want deposits, several booking pages (one per category), or reminder emails? Those need a paid Google plan. Cal.com (free tier) is an alternative that also syncs with Google Calendar; paste its link into `booking.url` instead.
 
-## Contact form
-By default, the form opens the visitor's email app with their message filled in. To receive messages directly, create a free form at formspree.io and add `action="https://formspree.io/f/YOUR_ID" method="POST"` to the `<form>` in `contact.html`.
+## Contact form: enquiries go to your email
+The form on `contact.html` sends each enquiry to the `email` address in `js/photos.js` using FormSubmit (formsubmit.co), which is free and needs no account.
+1. **One-time activation:** after the site is live, send yourself a test enquiry. FormSubmit emails you an "Activate Form" link. Click it, and every later enquiry arrives in your inbox as a neat table (name, email, phone, session type, date, message). Hit **Reply** to answer the client directly.
+2. **Optional:** the activation email also gives you a private alias link. Paste it into `formEndpoint` in `js/photos.js` to hide your address from the page source.
+3. **Notifications:** turn on notifications for the Gmail app on your phone. Look for messages with the subject "New booking enquiry".
 
 ## Publishing on GitHub Pages
 The workflow at `.github/workflows/pages.yml` publishes this folder every time it changes on `main`.
